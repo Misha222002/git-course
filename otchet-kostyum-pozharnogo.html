@@ -103,6 +103,20 @@
         font-size: 0.9rem;
         font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
       }
+      .table-scroll {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin: 0.75rem 0 1.25rem;
+      }
+      .table-scroll table { margin: 0; min-width: 520px; }
+      @media (max-width: 640px) {
+        .wrap { padding: 1.25rem 0.9rem 3rem; }
+        h1 { font-size: 1.35rem; }
+        h2 { font-size: 1.15rem; }
+        pre.scheme { font-size: 0.65rem; }
+        th, td { padding: 0.45rem 0.5rem; font-size: 0.85rem; }
+      }
       @media print {
         body { background: #fff; }
         .wrap { padding: 0; max-width: none; }
@@ -145,7 +159,8 @@
       <h3>1.2. Задачи, решаемые КОСТЮМОМ</h3>
 
       <h4>Измерить</h4>
-      <table>
+      <div class="table-scroll">
+<table>
         <thead>
           <tr><th>Параметр</th><th>Диапазон / ориентир</th><th>Назначение</th></tr>
         </thead>
@@ -161,6 +176,7 @@
           <tr><td>Пульс, SpO₂</td><td>40…200 уд/мин; 70…100 %</td><td>Газообмен и кровообращение</td></tr>
         </tbody>
       </table>
+      </div>
 
       <h4>Зарегистрировать</h4>
       <ul>
@@ -190,7 +206,8 @@
       </ul>
 
       <h4>Нормализовать (управлять) состояние / параметры</h4>
-      <table>
+      <div class="table-scroll">
+<table>
         <thead>
           <tr><th>Что нормализуем</th><th>Как</th></tr>
         </thead>
@@ -221,9 +238,11 @@
           </tr>
         </tbody>
       </table>
+      </div>
 
       <h4>Обеспечить замену функции</h4>
-      <table>
+      <div class="table-scroll">
+<table>
         <thead>
           <tr><th>Биологическая функция</th><th>Чем заменяется в костюме</th></tr>
         </thead>
@@ -246,6 +265,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
 
       <h2>2. Биологические и технические звенья и взаимодействия</h2>
 
@@ -259,7 +279,8 @@
       </ol>
 
       <h3>2.2. Технические звенья (по структуре аппарата ИВЛ)</h3>
-      <table>
+      <div class="table-scroll">
+<table>
         <thead>
           <tr><th>Узел аппарата ИВЛ (методичка)</th><th>Аналог в костюме пожарного</th></tr>
         </thead>
@@ -275,6 +296,7 @@
           <tr><td>Режим «заражённая атмосфера»</td><td>Закрытый контур без подсоса дыма</td></tr>
         </tbody>
       </table>
+      </div>
       <p>
         Дополнительно — <strong>теплозащитная подсистема</strong>: огнестойкий/отражающий слой,
         теплоизоляция, слой комфорта, контур охлаждения, датчики температуры.
